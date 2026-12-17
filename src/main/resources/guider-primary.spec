@@ -22,7 +22,7 @@ Guider:ROISPLIT     Boolean ${ROISplit}                   Guider ROI split?
 Guider:ROICCDTY     Integer ${ROICCDType}                 Guider CCD type
 Guider:ROIMILLI     Integer ${IntegrationTime}            Guider Integration time millis
 #
-# Additional headers requested by DM (https://jira.slac.stanford.edu/browse/LSSTCCSDRIVER-437)
+# Additional headers requested by DM (https://slac-int.atlassian.net/browse/LSSTCCSDRIVER-437)
 BLANK GuideDM
 BLANK GuideDM ---- Guider DM Info ----
 GuideDM:N_STAMPS!    Integer ${StampCount}                 The number of stamps in file

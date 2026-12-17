@@ -6,7 +6,7 @@ the upgrade. Recorded 2026-10-31 to return to later; not being fixed now (keepin
 the current change minimal).
 
 ## 1. `writeRegisters` releases the wrong array handle — BUG
-**JIRA: [LSSTCCSDRIVER-494](https://jira.slac.stanford.edu/browse/LSSTCCSDRIVER-494)** (fix in PR #17)
+**JIRA: [LSSTCCSDRIVER-494](https://slac-int.atlassian.net/browse/LSSTCCSDRIVER-494)** (fix in PR #17)
 
 `src/main/c/Store.cpp` ~line 1048-1049:
 ```cpp
@@ -18,7 +18,7 @@ wrong array is undefined behavior (JNI requires the same array the elements came
 from).
 
 ## 2. `openSourceChannel` — null check can't fire, returns dangling pointer — BUG
-**JIRA: [LSSTCCSDRIVER-495](https://jira.slac.stanford.edu/browse/LSSTCCSDRIVER-495)**
+**JIRA: [LSSTCCSDRIVER-495](https://slac-int.atlassian.net/browse/LSSTCCSDRIVER-495)**
 
 ~line 787-794:
 ```cpp
@@ -34,7 +34,7 @@ every other function here does with a stack `Source`/`Image`. As written a faile
 source is never detected, and the error branch returns a freed pointer.
 
 ## 3. `startGuider` / `validateGuider` — unbounded `nlocs` vs fixed buffer — BUG
-**JIRA: [LSSTCCSDRIVER-496](https://jira.slac.stanford.edu/browse/LSSTCCSDRIVER-496)**
+**JIRA: [LSSTCCSDRIVER-496](https://slac-int.atlassian.net/browse/LSSTCCSDRIVER-496)**
 
 ~line 406-417 and 444-454:
 ```cpp
